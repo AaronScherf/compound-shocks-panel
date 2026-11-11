@@ -84,6 +84,12 @@ Every source is free.
 | **PRMN** (Somalia displacement) | People arriving, by origin district | `fetch`, from HDX. No account. |
 | **IOM DTM** (Sudan displacement) | People displaced and present, by locality | `fetch`, from HDX. No account. |
 
+### Candidate source: REACH JMMI
+
+REACH's Joint Market Monitoring Initiative (JMMI) is **not an input to the current panel**. A [source-verified feasibility check](docs/feasibility/jmmi-api-2026-11-09.md) found that its Open API and country publication downloads are not consistently interchangeable: same-round survey counts differ in Somalia, Yemen, and Libya; published workbooks and API responses can have different units or levels of aggregation; and the API's live country coverage and latest rounds can lag the website. Sudan workbooks were downloadable in the check, while Sudan API requests failed. The API also returned an inconsistent `SYP` currency label in sampled Somalia, Uganda, and Burkina Faso `full_data` responses. Neither route is established as universally more complete.
+
+**For every future use of JMMI data**, identify the delivery route, country, collection round/month, retrieval date, record grain, units and currency, and any known API-versus-download discrepancy. Check the two routes for that country and round before treating them as substitutes, and state when equivalence is unknown. Confirm reuse terms and document a harmonization decision before adding JMMI to panel outputs or comparing its prices with WFP. The feasibility report records the observed differences; it does not authorize ingestion or redistribution.
+
 ## Running another country (Sudan walkthrough)
 
 An "instance" is a folder holding one country's settings. Sudan was added by copying Somalia's and changing what

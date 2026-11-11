@@ -1,0 +1,19 @@
+# Draft questions for REACH: Sudan JMMI units and reuse
+
+**Prepared:** 2026-11-09. **Status:** draft for owner review; not sent. These questions concern a possible research comparison with a locality-by-month Sudan panel covering 2021-01 through 2025-10. No JMMI data have been added to that panel.
+
+Public sources checked: [October 2024 analysis tables](https://repository.impact-initiatives.org/document/impact/c3720cf5/REACH_SDN_JMMI_Analysis-tables_October-2024-1.xlsx), [November 2024 analysis tables](https://repository.impact-initiatives.org/document/impact/b59f00e8/REACH_SDN_JMMI__Analysis-tables_November-2024-1.xlsx), [May 2025 analysis tables](https://repository.impact-initiatives.org/document/impact/e0165e54/REACH_SDN_JMMI_Analysis-Tables_May-2025_FV.xlsx), and [IMPACT's website terms](https://www.impact-initiatives.org/terms-and-conditions/). The workbooks' district-price sheets provide SDG medians and counts keyed by locality code, but do not state the physical item quantity in the sampled aggregate sheets.
+
+## Questions to send
+
+1. **Price quantities and definitions.** What exact commodity specification and standardized quantity underlie the Sudan analysis-table fields `Sorghum price` and `Veg oil price` in October/November 2024 and May 2025 (for example, grain type and SDG per kilogram or litre)? Were units, conversion factors, or specifications changed between rounds? Is there a country-specific codebook or questionnaire that gives the corresponding units for all monitored items? Does Sudan JMMI collect a wheat-flour price comparable to WFP's `Wheat flour` series?
+
+2. **Price statistics.** Does each `* price count` count distinct vendor quotations after cleaning? Are district values medians of vendor quotations, medians of market medians, or another aggregation? What do blank and zero item-price cells mean, and what minimum sample or suppression rule applies? These answers are needed before comparing levels with WFP's market-level SDG prices.
+
+3. **Functionality and restocking.** Are the November 2024 and May 2025 district `mfs_score`/`MFS score` values calculated on the same scale and from the same questionnaire? Was the October 2024 score unpublished or not collected? In the November `Stock Items` sheet, what do the values represent, what is the unit for restocking, and does `999` mean a special missing or unavailable response? Can scores or stock summaries be compared across months without a methodology break?
+
+4. **Permission for research use and redistribution.** IMPACT's website terms reserve reproduction rights for downloadable documents. May we download and retain these public Sudan JMMI workbooks locally for non-commercial research; extract their district-month aggregate values; combine those values with WFP and COD-AB in a derived panel; and publish that derived panel, summary tables/figures, and documented code in a public research repository? If allowed, what license, attribution, notice, or restrictions apply? Is the answer different for the survey-level September 2024 dataset or other vendor-level releases? A reply distinguishing local analysis from public redistribution would be especially useful.
+
+5. **API access, if supported.** The dashboard lists `SDN` from January 2024, but `get_metadata` omits SDN and `get_item_names?country=SDN` returns HTTP 500 while equivalent SOM and SSD requests succeed. Is Sudan JMMI intended to be available through the Open API, and if so, when should it appear there? Does the API contain the same country-specific MFS, restocking, and price variables as the published workbooks?
+
+The immediate decision depends most on questions 1–4. Question 5 concerns whether a future API route could replace manual workbook handling; it does not block read-only feasibility work with the public analysis tables.
