@@ -12,6 +12,11 @@
 - Treat transfer presence and placement as potentially endogenous. Do not present descriptive patterns as treatment effects.
 - Predefine missingness checks, source disagreements, sensitivity analyses, and disclosure limits before interpreting results.
 
+## Agent git rules
+
+Default: the "Git and approvals" section of `AGENTS.md`. Record here any rule specific to this repository (for example,
+that note edits may go straight to `main`).
+
 ## Decision log
 
 Record each substantive decision with date, author, evidence, alternatives considered, and affected outputs. Keep rejected or revised specifications visible rather than silently replacing them. Add preregistration or a dated analysis plan if confirmatory claims are pursued.
